@@ -1,0 +1,460 @@
+.section {
+  padding: 86px 40px;
+  background:
+    linear-gradient(180deg, #ffffff 0%, #f5f1ff 42%, #ffffff 100%);
+}
+
+.heroPanel {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(320px, 0.8fr);
+  gap: 34px;
+  align-items: stretch;
+  padding: 38px;
+  margin-bottom: 30px;
+  border: 1px solid rgba(135, 80, 247, 0.16);
+  border-radius: 8px;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.96), rgba(248, 244, 255, 0.96)),
+    radial-gradient(circle at 12% 18%, rgba(135, 80, 247, 0.18), transparent 28%);
+  box-shadow: 0 28px 80px rgba(42, 20, 84, 0.11);
+  overflow: hidden;
+}
+
+.heroPanel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(115, 85, 204, 0.08) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(115, 85, 204, 0.08) 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: linear-gradient(90deg, #000, transparent 70%);
+  pointer-events: none;
+}
+
+.intro {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+}
+
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #8750f7;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.intro h1 {
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.08;
+  font-weight: 800;
+  margin-bottom: 16px;
+  color: #2a1454;
+}
+
+.intro p {
+  color: #5d536b;
+  font-size: 17px;
+  line-height: 1.75;
+  margin: 0;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 26px;
+}
+
+.heroActions a,
+.ctaBand a {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border-radius: 999px;
+  padding: 0 24px;
+  text-decoration: none;
+  font-weight: 800;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+.heroActions a:first-child,
+.ctaBand a {
+  color: #ffffff;
+  background: linear-gradient(to right, #7355cc, #13012d);
+  box-shadow: 0 14px 34px rgba(42, 20, 84, 0.22);
+}
+
+.heroActions a:last-child {
+  color: #2a1454;
+  border: 1px solid rgba(42, 20, 84, 0.18);
+  background: #ffffff;
+}
+
+.heroActions a:hover,
+.ctaBand a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 42px rgba(42, 20, 84, 0.24);
+}
+
+.previewCard {
+  position: relative;
+  z-index: 1;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 8px;
+  padding: 26px;
+  background: #2a1454;
+  color: #ffffff;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12);
+}
+
+.previewLabel {
+  width: fit-content;
+  border-radius: 999px;
+  padding: 7px 12px;
+  color: #2a1454;
+  background: #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+
+.flowLine {
+  position: relative;
+  display: grid;
+  gap: 12px;
+}
+
+.flowLine::before {
+  content: "";
+  position: absolute;
+  left: 18px;
+  top: 18px;
+  bottom: 18px;
+  width: 2px;
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.flowLine span {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 800;
+}
+
+.flowLine span::before {
+  content: "";
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  border-radius: 50%;
+  background: linear-gradient(to right, #8750f7, #ffffff);
+  box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.08);
+}
+
+.previewCard p {
+  color: #ded5f3;
+  line-height: 1.7;
+  margin: 22px 0 0;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 34px;
+}
+
+.stat {
+  min-height: 126px;
+  border: 1px solid rgba(135, 80, 247, 0.16);
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 18px 50px rgba(42, 20, 84, 0.08);
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.stat:hover {
+  transform: translateY(-4px);
+  border-color: rgba(135, 80, 247, 0.34);
+}
+
+.stat span {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #ffffff;
+  background: linear-gradient(to right, #7355cc, #13012d);
+  margin-bottom: 10px;
+}
+
+.stat strong {
+  display: block;
+  color: #2a1454;
+  font-size: 28px;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.stat p {
+  color: #6a6176;
+  font-size: 14px;
+  margin: 0;
+}
+
+.mapGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.group {
+  border: 1px solid rgba(42, 20, 84, 0.12);
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 24px 60px rgba(42, 20, 84, 0.1);
+  padding: 30px;
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.group:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 30px 70px rgba(42, 20, 84, 0.14);
+}
+
+.group::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 5px;
+  background: linear-gradient(180deg, #8750f7, #13012d);
+}
+
+.groupHeader {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.groupIcon {
+  width: 54px;
+  height: 54px;
+  flex: 0 0 54px;
+  border-radius: 50%;
+  background: #f1eaff;
+  color: #7355cc;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 23px;
+}
+
+.step {
+  display: inline-flex;
+  color: #8750f7;
+  font-size: 13px;
+  font-weight: 900;
+  margin-bottom: 6px;
+}
+
+.group h2 {
+  font-size: 24px;
+  color: #2a1454;
+  margin: 0 0 8px;
+  font-weight: 800;
+}
+
+.groupHeader p {
+  color: #665d72;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.group ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.group li {
+  border: 1px solid rgba(135, 80, 247, 0.14);
+  border-radius: 8px;
+  background: #fbfaff;
+  padding: 16px 18px;
+  transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+}
+
+.group li:hover {
+  transform: translateX(4px);
+  border-color: rgba(135, 80, 247, 0.38);
+  background: #ffffff;
+}
+
+.routeBadge {
+  display: inline-flex;
+  width: fit-content;
+  border-radius: 999px;
+  padding: 5px 10px;
+  background: #efe8ff;
+  color: #7355cc;
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.group a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: #2a1454;
+  font-weight: 800;
+  font-size: 17px;
+  text-decoration: none;
+  margin-bottom: 5px;
+}
+
+.group a svg {
+  color: #8750f7;
+  font-size: 14px;
+  transition: transform 0.25s ease;
+}
+
+.group a:hover {
+  color: #8750f7;
+}
+
+.group li:hover a svg {
+  transform: translateX(4px);
+}
+
+.group li span:last-child {
+  display: block;
+  color: #6d6478;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.ctaBand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 34px;
+  padding: 28px 32px;
+  border-radius: 8px;
+  background: linear-gradient(to right, #2a1454, #13012d);
+  color: #ffffff;
+  box-shadow: 0 24px 70px rgba(42, 20, 84, 0.18);
+}
+
+.ctaBand span {
+  display: block;
+  color: #d8c8ff;
+  font-size: 14px;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.ctaBand h2 {
+  font-size: clamp(22px, 3vw, 32px);
+  line-height: 1.25;
+  margin: 0;
+  font-weight: 800;
+}
+
+.ctaBand a {
+  flex: 0 0 auto;
+  background: #ffffff;
+  color: #2a1454;
+  box-shadow: none;
+}
+
+@media (max-width: 991px) {
+  .heroPanel {
+    grid-template-columns: 1fr;
+  }
+
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .mapGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .ctaBand {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 52px 16px;
+  }
+
+  .heroPanel {
+    padding: 24px 18px;
+  }
+
+  .heroActions {
+    flex-direction: column;
+  }
+
+  .heroActions a,
+  .ctaBand a {
+    width: 100%;
+  }
+
+  .previewCard {
+    padding: 22px;
+  }
+
+  .statsGrid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .stat {
+    min-height: 108px;
+  }
+
+  .group {
+    padding: 24px 18px;
+  }
+
+  .groupHeader {
+    flex-direction: column;
+  }
+
+  .ctaBand {
+    padding: 24px 18px;
+  }
+}

@@ -1,0 +1,124 @@
+
+/* 🔥 HEADING */
+.section {
+  position: relative;
+  padding: 80px 40px;
+  overflow: hidden;
+  background: #f6f3fc;
+  color: #2a1454;
+}
+
+.section::before {
+  content: "";
+  position: absolute;
+  width: 430px;
+  height: 430px;
+  right: -120px;
+  top: -130px;
+  border-radius: 50%;
+  background: #a855f7;
+  filter: blur(170px);
+  opacity: 0.25;
+}
+
+.heading {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  font-size: 50px;
+  font-weight: 700;
+   background: linear-gradient(to right, #7355cc, #13012d);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 60px;
+}
+
+/* 🔥 SWIPER ALIGNMENT */
+.swiper {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: 60px 0 !important; /* 🔥 top + bottom space */
+  overflow: visible !important; /* 🔥 CUTTING FIX */
+}
+
+.swiper-slide {
+  height: auto !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 🔥 PERFECT CARD */
+.card {
+  width: 100%;
+  max-width: 280px;
+  aspect-ratio: 1 / 1;
+  background: #fff;
+  border-radius: 20px;
+  padding: 16px;
+  margin: 20px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  transition: all 0.3s ease;
+  overflow: hidden; 
+  cursor: pointer;
+}
+
+/* 🔥 HOVER EFFECT */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+/* 🔥 IMAGE */
+.img {
+  width: 100%;
+  height: 70%;
+  object-fit: cover;
+  border-radius: 12px;
+  background-color: #f0f0f0; /* अगर इमेज लोड न हो तो बैकग्राउंड दिखे */
+}
+
+/* 🔥 TEXT */
+.card h2 {
+  margin: 10px 0 0 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #2a1454;
+  line-height: 1.4;
+  width: 100%;
+  /* नाम लंबा होने पर डॉट-डॉट (...) आ जाएगा */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 🔥 MOBILE RESPONSIVE */
+@media (max-width: 576px) {
+  .section {
+    padding: 60px 20px;
+  }
+
+  .heading {
+    font-size: 32px;
+    margin-bottom: 40px;
+  }
+
+  .card {
+    max-width: 240px;
+    padding: 12px;
+  }
+
+  .img {
+    height: 65%;
+  }
+
+  .card h2 {
+    font-size: 14px;
+  }
+}
